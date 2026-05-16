@@ -1,0 +1,9 @@
+{
+  "name": "Raffy Dinero Portfolio",
+  "short_name": "Portfolio",
+  "description": "Offline-ready personal portfolio website.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e"
+}
